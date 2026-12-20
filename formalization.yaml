@@ -33,9 +33,9 @@ sources:
   - title: "Refutation of Barát–Nagy Conjecture 3.8 at n = 4 (K_8)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/barat-nagy-conj-3-8-k8-rainbow-factor"
+    id: "https://doi.org/10.5281/zenodo.25463753"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/barat-nagy-conj-3-8-k8-rainbow-factor"
+    location: "https://doi.org/10.5281/zenodo.25463753"
     relationship: other
     author_endorsement: participated
     note: >-
@@ -45,6 +45,7 @@ sources:
       with zero sorry outside Challenge.lean, zero native_decide, and standard
       axioms only. Generated and checked by AI systems. No human mathematician
       has yet refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/barat-nagy-conj-3-8-k8-rainbow-factor.
   - title: "Transversals in generalized Latin squares"
     authors:
       - "János Barát"
