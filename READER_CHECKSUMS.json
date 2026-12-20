@@ -153,16 +153,16 @@
     },
     {
       "path": "BaratNagyConj38K8RainbowFactor/fidelity.json",
-      "source_sha256": "91d2899fe0140c1cbb96921f59ed77a26a539d3e22ff046240956efd40743fd3",
-      "source_lines": 125,
-      "reader_sha256": "f77109081b89dcc0f701851d0305da40acee2e53f760ed89fd4864f057269ac0",
-      "reader_lines": 74,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "source_sha256": "36588927dea38d3f2ca32eaceb3b11221918111061f3489d09ad5c0d31c40712",
+      "source_lines": 129,
+      "reader_sha256": "e2691d44429674a3825e150c5e2dfcbf7fa593cede494ed71840a8bbe9793d08",
+      "reader_lines": 78,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "BaratNagyConj38K8RainbowFactor/receipt.json",
-      "source_sha256": "bbaea2cf5b51023936011083bafb29e3be815b8fb6ac491e7671fa359fbb493b",
-      "source_lines": 599,
+      "source_sha256": "9b2174c19d0b24ca5fb6a2e5ea77ccdbe400e55938008d827b774b0c0c452278",
+      "source_lines": 601,
       "reader_sha256": "d7f8823f38d414f0b28f78a9c96303d498908433b99a5bebcfc445ba978a5bf4",
       "reader_lines": 499,
       "summary": "standalone reader metadata export; shipped source digests recomputed"

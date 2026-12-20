@@ -240,12 +240,19 @@ review:
     and the 2 term aliases in Solution.lean, zero sorry outside Challenge.lean,
     zero native_decide, standard axioms only). Independent Palomar Comparator
     verification and automated editorial review take place in the Palomar
-    submission pipeline after submission. An automated statement-fidelity
-    assessment recorded in BaratNagyConj38K8RainbowFactor/fidelity.json maps 2
-    of 2 formal Lean theorem statements and 2 of 2 specification definitions
-    against their informal mathematical statements. The assessment confirmed
-    all statements and definitions exact and the single nat_truncating_sub
-    convention safe. No human mathematician has yet refereed the proof.
+    submission pipeline after submission. An automated offline
+    statement-fidelity assessment recorded in
+    BaratNagyConj38K8RainbowFactor/fidelity.json maps and compares 2 of 2
+    formal Lean theorem statements and 2 of 2 specification definitions in
+    Challenge.lean and BaratNagyConj38K8RainbowFactor/Defs.lean directly
+    against their informal mathematical statements (in formalization.yaml
+    alignment, README.md, and BaratNagyConj38K8RainbowFactor/BARRIERS.md,
+    summarizing Barát–Nagy Conjecture 3.8 and published Conjecture 3.9),
+    confirming all statements and definitions exact and the single
+    nat_truncating_sub convention safe (primary source PDF verification of
+    arXiv:1701.08220v1 and Ars Math. Contemp. 16 (2019) is recorded separately
+    in the companion paper's reference log rather than re-fetched during the
+    offline fidelity check). No human mathematician has yet refereed the proof.
 
 alignment:
   namespace: "Arxiv1701_08220.SevenObstruction"
