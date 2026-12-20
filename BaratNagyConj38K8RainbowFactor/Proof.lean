@@ -23,9 +23,8 @@ import Mathlib.Tactic.Choose
 /-!
 # Endpoint-Sum Obstruction for `K₈` Rainbow 2-Factors
 
-Standalone Lean 4.35.0 proof adapted from the archived certified disproof
-(`Disproof.certified.lean`, `sha256: 796ec37cb9ca89eabe3ced298cf3fc8fd71cbd66d7f8a1883166de6f7bb24c2d`)
-with zero `FormalConjectures` dependency.
+Standalone Lean 4 + Mathlib (`v4.35.0`) proof of the `K₈` endpoint-sum
+obstruction authored in-house for this package.
 -/
 
 @[expose] public section

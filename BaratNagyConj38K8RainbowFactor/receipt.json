@@ -6,7 +6,7 @@
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 59,
+      "line": 62,
       "kind": "nat_truncating_sub",
       "declaration": "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor",
       "snippet": "∀ (c : Fin (2*n) → Fin (2*n) → Fin (2*n-1)), Proper c →",
@@ -40,19 +40,19 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "BaratNagyConj38K8RainbowFactor/Sanity.lean",
   "source_files": 5,
-  "sources_sha256": "ec92d28b885b1048a0fcc26d23e5f10ad530668d5855c88e81669331a9fa66de",
+  "sources_sha256": "bffea80ec1c89d55224a8140edb46817bb95a3611aa01910aef9da6a2f987a0e",
   "per_file_sha256": {
     "BaratNagyConj38K8RainbowFactor.lean": "3a825bda58b9fc3efbbbe10a32cb100511c5bee261573e9cbb308d15cd11c4c7",
     "BaratNagyConj38K8RainbowFactor/Defs.lean": "ec32edd4742008fe064d616eacd3c8b306c4802f0c78ed9dfcd86cf8c2d65e66",
-    "BaratNagyConj38K8RainbowFactor/Proof.lean": "319d3038953401460e6a4217ccf387909177c1651e6c4d139f548c0f556c9247",
-    "BaratNagyConj38K8RainbowFactor/Sanity.lean": "8f3c01e841951d70dfee3c6f272187c609c5e2aa3ff7e8a337e6310da7efd6f6",
+    "BaratNagyConj38K8RainbowFactor/Proof.lean": "e2ad036456c20908f92a3d29409bfedaac489ca490b8620f594fe2486b9d09bc",
+    "BaratNagyConj38K8RainbowFactor/Sanity.lean": "2a11bbfcf2a6c2b075d9f7f420548c26dfcb962dfaf3c51a758180451e55fe68",
     "BaratNagyConj38K8RainbowFactor/Verify.lean": "87c7ae5610075b7cc6bde44c5781c5a46fd76200f9b1aa5be6ba236dfbc60320"
   },
   "inputs_sha256": {
     "BaratNagyConj38K8RainbowFactor/Verify.lean": "87c7ae5610075b7cc6bde44c5781c5a46fd76200f9b1aa5be6ba236dfbc60320",
     "BaratNagyConj38K8RainbowFactor.lean": "3a825bda58b9fc3efbbbe10a32cb100511c5bee261573e9cbb308d15cd11c4c7",
     "BaratNagyConj38K8RainbowFactor/Defs.lean": "ec32edd4742008fe064d616eacd3c8b306c4802f0c78ed9dfcd86cf8c2d65e66",
-    "BaratNagyConj38K8RainbowFactor/Proof.lean": "319d3038953401460e6a4217ccf387909177c1651e6c4d139f548c0f556c9247",
+    "BaratNagyConj38K8RainbowFactor/Proof.lean": "e2ad036456c20908f92a3d29409bfedaac489ca490b8620f594fe2486b9d09bc",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "b54769ce3f6d2dc1c365ee6a97a5b19f7865404793b8a232c9292c2c0adb1b03"
   },

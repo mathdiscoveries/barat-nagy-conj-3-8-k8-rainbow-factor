@@ -3,20 +3,206 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
   "files": [
     {
+      "path": "BaratNagyConj38K8RainbowFactor/Proof.lean",
+      "source_sha256": "e2ad036456c20908f92a3d29409bfedaac489ca490b8620f594fe2486b9d09bc",
+      "source_lines": 202,
+      "reader_sha256": "e2ad036456c20908f92a3d29409bfedaac489ca490b8620f594fe2486b9d09bc",
+      "reader_lines": 202,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "319d3038953401460e6a4217ccf387909177c1651e6c4d139f548c0f556c9247",
+      "dossier_code_sha256": "776340a8e6f6500b47dcd2e55bffbf7b18d04cf9713e94993203aecbdb3be19c",
+      "dossier_doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "BaratNagyConj38K8RainbowFactor/Sanity.lean",
+      "source_sha256": "2a11bbfcf2a6c2b075d9f7f420548c26dfcb962dfaf3c51a758180451e55fe68",
+      "source_lines": 102,
+      "reader_sha256": "2a11bbfcf2a6c2b075d9f7f420548c26dfcb962dfaf3c51a758180451e55fe68",
+      "reader_lines": 102,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "8f3c01e841951d70dfee3c6f272187c609c5e2aa3ff7e8a337e6310da7efd6f6",
+      "dossier_code_sha256": "3e83b967632a9e1c87f9e328f9ade22c82d0b244f34bc00017f804c54daadfe3",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "BaratNagyConj38K8RainbowFactor/fidelity.json",
       "source_sha256": "91d2899fe0140c1cbb96921f59ed77a26a539d3e22ff046240956efd40743fd3",
       "source_lines": 125,
-      "reader_sha256": "e602842402117c0eba65de75794b3b83391f4f3cfb58df081f25695af505b1bf",
+      "reader_sha256": "f77109081b89dcc0f701851d0305da40acee2e53f760ed89fd4864f057269ac0",
       "reader_lines": 74,
-      "summary": "standalone reader metadata export"
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "BaratNagyConj38K8RainbowFactor/receipt.json",
-      "source_sha256": "2fa4609f4d269c65597ab6f7fb7aabf04261ec6625d7dd03c4fe30d07097daff",
-      "source_lines": 587,
-      "reader_sha256": "d73ec552526bd8322486e6b3d89ce86fd1682a955c4408b679135bc1598f72bf",
+      "source_sha256": "bbaea2cf5b51023936011083bafb29e3be815b8fb6ac491e7671fa359fbb493b",
+      "source_lines": 599,
+      "reader_sha256": "d7f8823f38d414f0b28f78a9c96303d498908433b99a5bebcfc445ba978a5bf4",
       "reader_lines": 499,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "Challenge.lean",
+      "source_sha256": "8aec7d0388dfbd195a78993cd863a2a654837f8637b517e34e20ae868098faf4",
+      "source_lines": 68,
+      "reader_sha256": "8aec7d0388dfbd195a78993cd863a2a654837f8637b517e34e20ae868098faf4",
+      "reader_lines": 68,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "26f072894c103a8d764aedf4ce07ba5bdaf8300b7acb9439a4d4ed90c9f7d23e",
+      "dossier_code_sha256": "d5c0529893d968faf3655a3cb4cdf4062a09e987e4ec61c113265b9cc0f0f505",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "README.md",

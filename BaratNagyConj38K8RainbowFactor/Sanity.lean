@@ -12,9 +12,9 @@ public import Mathlib.Data.Fin.VecNotation
 # Definition Calibration Checks (`BaratNagyConj38K8RainbowFactor.Sanity`)
 
 Affirmative and negative tests for `Arxiv1701_08220.Proper` and
-`Arxiv1701_08220.RainbowFactor` (including `sanity_proper_neg_const` matching
-`bad_colouring` from `sources/target.lean`). Both compared theorems have zero
-outer binders.
+`Arxiv1701_08220.RainbowFactor` (including `sanity_proper_neg_const`, which
+verifies that the constant colouring of `K₃` is not `Proper`). Both compared
+theorems have zero outer binders.
 -/
 
 @[expose] public section

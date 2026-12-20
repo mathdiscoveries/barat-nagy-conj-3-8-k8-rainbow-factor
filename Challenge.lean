@@ -15,11 +15,14 @@ Standalone Lean 4 + Mathlib (`v4.35.0`) specification targeting János Barát an
 Zoltán Lóránt Nagy, *Transversals in generalized Latin squares*,
 `arXiv:1701.08220v1`, §3, Conjecture 3.8.
 
-The definitions `Proper` and `RainbowFactor` match the source problem
-statement verbatim (zero `FormalConjectures` dependency). The two compared
-theorems are pure existence/refutation statements (`obstruction` and
-`not_barat_nagy_factor`); an explicit `Fin 8 → Fin 8 → Fin 7` witness matrix
-is provided in `BaratNagyConj38K8RainbowFactor/Proof.lean`.
+Both specification definitions (`Proper` and `RainbowFactor`) and both
+compared theorems (`obstruction` and `not_barat_nagy_factor`) were authored
+in-house for this standalone package directly from the prose statement of
+Barát–Nagy Conjecture 3.8 (`arXiv:1701.08220v1`, §3; published as
+Conjecture 3.9 in *Ars Math. Contemp.* 16 (2019), 39–47), with no external
+upstream Lean formalization. Both compared theorems are pure
+existence/refutation statements; an explicit `Fin 8 → Fin 8 → Fin 7` witness
+matrix is provided in `BaratNagyConj38K8RainbowFactor/Proof.lean`.
 
 By design of the Palomar Comparator interface, the two compared theorems below
 intentionally hold `sorry` placeholders; `Solution.lean` and

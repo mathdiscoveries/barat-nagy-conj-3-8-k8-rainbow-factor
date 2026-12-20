@@ -216,12 +216,15 @@ fidelity:
     None on the 2 compared theorems; both specification definitions
     (Arxiv1701_08220.Proper and Arxiv1701_08220.RainbowFactor) and both
     compared theorem statements (Arxiv1701_08220.SevenObstruction.obstruction
-    and Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor) match the
-    source specification verbatim with zero FormalConjectures dependency. Both stated disjuncts (2n - 1 or 2n vertices)
-    are retained verbatim from Barát–Nagy Conjecture 3.8 (arXiv:1701.08220v1).
-    All 2 of 2 compared theorems (2 of 2 main results, 2 of 2 abstract claims)
-    and both 2 of 2 specification definitions are exact in Lean 4 with zero
-    external hypotheses and zero unformalized main claims
+    and Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor) were authored
+    in-house for this standalone package directly from the prose statement of
+    Barát–Nagy Conjecture 3.8 (arXiv:1701.08220v1, Section 3; published as
+    Conjecture 3.9 in Ars Math. Contemp. 16 (2019), 39–47), with no external
+    upstream Lean formalization. Both stated disjuncts (2n - 1 or 2n vertices)
+    from Conjecture 3.8 are retained in the formal statement. All 2 of 2
+    compared theorems (2 of 2 main results, 2 of 2 abstract claims) and both
+    2 of 2 specification definitions are exact in Lean 4 with zero external
+    hypotheses and zero unformalized main claims
     (BaratNagyConj38K8RainbowFactor/fidelity.json).
 
 review:

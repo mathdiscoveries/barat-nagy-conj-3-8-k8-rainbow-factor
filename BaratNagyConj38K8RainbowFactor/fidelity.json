@@ -2,8 +2,7 @@
   "schema_version": 2,
   "target": "BaratNagyConj38K8RainbowFactor",
   "spec_module": "Challenge",
-  "spec_sha256": "26f072894c103a8d764aedf4ce07ba5bdaf8300b7acb9439a4d4ed90c9f7d23e",
-  "sources_sha256": "ec92d28b885b1048a0fcc26d23e5f10ad530668d5855c88e81669331a9fa66de",
+  "sources_sha256": "bffea80ec1c89d55224a8140edb46817bb95a3611aa01910aef9da6a2f987a0e",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "pure-math",
@@ -70,5 +69,6 @@
       "restriction_excerpts": [],
       "notes": "Byte-identical in Challenge.lean, Defs.lean and target.lean; the kernel value in the fidelity packet agrees up to notation of Finset.filter. e.1 < e.2 forbids loops and stores each unordered edge once, so E is a simple graph; endpoints lie in V. The filter counts each incident edge once per endpoint (no loops), so degree exactly 2 at every vertex of V, and vertices outside V have degree 0. This is exactly a 2-factor of the induced K_V, a disjoint union of cycles of length at least 3, with no single-Hamilton-cycle requirement, as the ledger states. Set.InjOn of e ↦ c e.1 e.2 on E is the rainbow condition; reading the upper-triangular entry is harmless because Proper forces symmetry in every use. The empty pair V = E = ∅ satisfies the definition, but both compared theorems exclude it through the cardinality disjunction. Calibrated by one affirmative and three negative kernel checks."
     }
-  ]
+  ],
+  "shipped_source_files": 5
 }
