@@ -168,6 +168,14 @@
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
+      "path": "CITATION.cff",
+      "source_sha256": "82fbcd199ce6fac8cdefec4171aeaa13a40fc9062c1763ca6ee9108dc55c0d08",
+      "source_lines": 20,
+      "reader_sha256": "03a313716e42c1854c029696eebbdc5718f92f490adb0bf03936c27a4d9bcdde",
+      "reader_lines": 21,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "Challenge.lean",
       "source_sha256": "8aec7d0388dfbd195a78993cd863a2a654837f8637b517e34e20ae868098faf4",
       "source_lines": 68,
