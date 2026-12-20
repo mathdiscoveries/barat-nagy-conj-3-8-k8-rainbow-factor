@@ -1,0 +1,41 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "Arxiv1701_08220.Proper",
+      "type": "{m k : ℕ} → (Fin m → Fin m → Fin k) → Prop",
+      "value": "fun {m k : ℕ} (c : Fin m → Fin m → Fin k) =>\n  (∀ (i j : Fin m), c i j = c j i) ∧ ∀ (i j l : Fin m), i ≠ j → i ≠ l → c i j = c i l → j = l"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_08220.RainbowFactor",
+      "type": "{m k : ℕ} → (Fin m → Fin m → Fin k) → Finset (Fin m) → Finset (Fin m × Fin m) → Prop",
+      "value": "fun {m k : ℕ} (c : Fin m → Fin m → Fin k) (V : Finset (Fin m)) (E : Finset (Fin m × Fin m)) =>\n  (∀ e ∈ E, e.1 < e.2 ∧ e.1 ∈ V ∧ e.2 ∈ V) ∧\n    (∀ i ∈ V, {e ∈ E | e.1 = i ∨ e.2 = i}.card = 2) ∧ Set.InjOn (fun (e : Fin m × Fin m) => c e.1 e.2) ↑E",
+      "value_typed": "fun {m k : ℕ} (c : Fin m → Fin m → Fin k) (V : Finset (Fin m)) (E : Finset (Fin m × Fin m)) =>\n  (∀ e ∈ E, e.1 < e.2 ∧ e.1 ∈ V ∧ e.2 ∈ V) ∧\n    (∀ i ∈ V, {e ∈ E | e.1 = i ∨ e.2 = i}.card = 2) ∧\n      Set.InjOn (fun (e : Fin m × Fin m) => c e.1 e.2) (↑E : Set (Fin m × Fin m))"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor",
+      "statement": "¬∀ (n : ℕ), 2 ≤ n → ∀ (c : Fin (2 * n) → Fin (2 * n) → Fin (2 * n - 1)), Arxiv1701_08220.Proper c → ∃ (V : Finset (Fin (2 * n))) (E : Finset (Fin (2 * n) × Fin (2 * n))), (V.card = 2 * n - 1 ∨ V.card = 2 * n) ∧ Arxiv1701_08220.RainbowFactor c V E",
+      "statement_sha256": "a4bc8562fb9e3a92879805a18c4930eca18483dcc4d35376d7b4bf4d17db1db8"
+    },
+    {
+      "name": "Arxiv1701_08220.SevenObstruction.obstruction",
+      "statement": "∃ (c : Fin 8 → Fin 8 → Fin 7), Arxiv1701_08220.Proper c ∧ ¬∃ (V : Finset (Fin 8)) (E : Finset (Fin 8 × Fin 8)), (V.card = 7 ∨ V.card = 8) ∧ Arxiv1701_08220.RainbowFactor c V E",
+      "statement_sha256": "1f2167b71c2840fe5060cb1d1838212efc920d1f8fd03b195877693224d3f5e4"
+    }
+  ]
+}

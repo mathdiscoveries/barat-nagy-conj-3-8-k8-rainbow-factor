@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "target": "BaratNagyConj38K8RainbowFactor",
+  "spec_module": "Challenge",
+  "spec_sha256": "26f072894c103a8d764aedf4ce07ba5bdaf8300b7acb9439a4d4ed90c9f7d23e",
+  "sources_sha256": "ec92d28b885b1048a0fcc26d23e5f10ad530668d5855c88e81669331a9fa66de",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "pure-math",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "claims_total": 2,
+    "claims_exact_in_lean": 2,
+    "summary": "Both compared theorems match the ledger and the source Lean target exactly. C1 (obstruction) asserts a proper 7-edge-colouring of K_8 with no rainbow 2-factor on 7 or 8 vertices; C2 (not_barat_nagy_factor) is the exact negation of barat_nagy_factor from target.lean, the formal form of Barat and Nagy's Conjecture 3.8 (arXiv:1701.08220v1, Section 3) on the domain n >= 2. Proper and RainbowFactor are copied verbatim from target.lean and capture a proper edge-colouring of K_m (diagonal ignored) and a rainbow 2-regular simple subgraph spanning a vertex set V (a disjoint union of cycles, not necessarily one Hamilton cycle). The single truncating-subtraction flag (2 * n - 1 under 2 <= n) is harmless. Only n = 4 is settled; other n are not addressed. The rainbow reading of the source word multicolored follows the ledger and target.lean; the source PDF was not consulted in this audit."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "lean_theorem": "Arxiv1701_08220.SevenObstruction.obstruction",
+      "lean_decl": "Arxiv1701_08220.SevenObstruction.obstruction",
+      "lean_statement_sha256": "1f2167b71c2840fe5060cb1d1838212efc920d1f8fd03b195877693224d3f5e4",
+      "informal_statement": "There exists a proper 7-edge-colouring `c` of the complete graph `K_8` (on 8 vertices using 7 colours) that contains no rainbow 2-factor on 7 or 8 vertices.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    },
+    {
+      "id": "C2",
+      "lean_theorem": "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor",
+      "lean_decl": "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor",
+      "lean_statement_sha256": "a4bc8562fb9e3a92879805a18c4930eca18483dcc4d35376d7b4bf4d17db1db8",
+      "informal_statement": "It is false that for every integer `n >= 2` and every proper `(2n - 1)`-edge-colouring `c` of `K_{2n}`, there exists a rainbow 2-factor on `2n - 1` or `2n` vertices.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "blocking": false,
+      "justification": "The only natural-number subtraction is 2 * n - 1, occurring in the colour type Fin (2 * n - 1) and in V.card = 2 * n - 1, both under the hypothesis 2 ≤ n. Then 2 * n ≥ 4 and 2 * n - 1 ≥ 3 equals the integer value 2n - 1, so truncation to 0 (possible only at n = 0) never occurs and the colour palette is never emptied. The proof uses n = 4, where 2 * 4 - 1 = 7 exactly."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "Arxiv1701_08220.Proper",
+      "discipline": "pure-math",
+      "canonical_reference": "Proper edge-colouring of the complete graph K_m (the informal claim ledger Definitions; Barat and Nagy, arXiv:1701.08220v1, Section 3, Conjecture 3.8: proper edge-coloring of K_{2n} by 2n - 1 colors)",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Byte-identical in Challenge.lean, Defs.lean and target.lean, and the kernel value in the fidelity packet agrees. Symmetry c i j = c j i makes the colour a function of the unordered edge; the second conjunct is row injectivity off the diagonal, which is exactly properness (two edges sharing a vertex get different colours). Diagonal entries are unconstrained, which is correct because K_m has no loops. Surjectivity onto the palette is not required, but with m = 2n vertices and k = 2n - 1 colours each row has 2n - 1 distinct off-diagonal entries, so every colour appears at every vertex and every colour class is a perfect matching, matching the source setting. No hidden restriction: m and k are arbitrary naturals. Calibrated by two affirmative and two negative kernel checks."
+    },
+    {
+      "decl": "Arxiv1701_08220.RainbowFactor",
+      "discipline": "pure-math",
+      "canonical_reference": "Multicolored (rainbow) 2-factor on a vertex set V: a 2-regular simple spanning subgraph of V, i.e. a vertex-disjoint union of cycles covering V, with pairwise distinct edge colours (the informal claim ledger Definitions; Barat and Nagy, arXiv:1701.08220v1, Section 3, Conjecture 3.8)",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Byte-identical in Challenge.lean, Defs.lean and target.lean; the kernel value in the fidelity packet agrees up to notation of Finset.filter. e.1 < e.2 forbids loops and stores each unordered edge once, so E is a simple graph; endpoints lie in V. The filter counts each incident edge once per endpoint (no loops), so degree exactly 2 at every vertex of V, and vertices outside V have degree 0. This is exactly a 2-factor of the induced K_V, a disjoint union of cycles of length at least 3, with no single-Hamilton-cycle requirement, as the ledger states. Set.InjOn of e ↦ c e.1 e.2 on E is the rainbow condition; reading the upper-triangular entry is harmless because Proper forces symmetry in every use. The empty pair V = E = ∅ satisfies the definition, but both compared theorems exclude it through the cardinality disjunction. Calibrated by one affirmative and three negative kernel checks."
+    }
+  ]
+}

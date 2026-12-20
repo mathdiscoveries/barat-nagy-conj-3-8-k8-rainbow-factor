@@ -1,0 +1,499 @@
+{
+  "status": "PASS",
+  "verify_file": "BaratNagyConj38K8RainbowFactor/Verify.lean",
+  "print_axioms_statements": 9,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 59,
+      "kind": "nat_truncating_sub",
+      "declaration": "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor",
+      "snippet": "∀ (c : Fin (2*n) → Fin (2*n) → Fin (2*n-1)), Proper c →",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 2,
+    "exact_lean_claims": 2,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 2,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "BaratNagyConj38K8RainbowFactor",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "BaratNagyConj38K8RainbowFactor/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "ec92d28b885b1048a0fcc26d23e5f10ad530668d5855c88e81669331a9fa66de",
+  "per_file_sha256": {
+    "BaratNagyConj38K8RainbowFactor.lean": "3a825bda58b9fc3efbbbe10a32cb100511c5bee261573e9cbb308d15cd11c4c7",
+    "BaratNagyConj38K8RainbowFactor/Defs.lean": "ec32edd4742008fe064d616eacd3c8b306c4802f0c78ed9dfcd86cf8c2d65e66",
+    "BaratNagyConj38K8RainbowFactor/Proof.lean": "319d3038953401460e6a4217ccf387909177c1651e6c4d139f548c0f556c9247",
+    "BaratNagyConj38K8RainbowFactor/Sanity.lean": "8f3c01e841951d70dfee3c6f272187c609c5e2aa3ff7e8a337e6310da7efd6f6",
+    "BaratNagyConj38K8RainbowFactor/Verify.lean": "87c7ae5610075b7cc6bde44c5781c5a46fd76200f9b1aa5be6ba236dfbc60320"
+  },
+  "inputs_sha256": {
+    "BaratNagyConj38K8RainbowFactor/Verify.lean": "87c7ae5610075b7cc6bde44c5781c5a46fd76200f9b1aa5be6ba236dfbc60320",
+    "BaratNagyConj38K8RainbowFactor.lean": "3a825bda58b9fc3efbbbe10a32cb100511c5bee261573e9cbb308d15cd11c4c7",
+    "BaratNagyConj38K8RainbowFactor/Defs.lean": "ec32edd4742008fe064d616eacd3c8b306c4802f0c78ed9dfcd86cf8c2d65e66",
+    "BaratNagyConj38K8RainbowFactor/Proof.lean": "319d3038953401460e6a4217ccf387909177c1651e6c4d139f548c0f556c9247",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b54769ce3f6d2dc1c365ee6a97a5b19f7865404793b8a232c9292c2c0adb1b03"
+  },
+  "per_file_code_signatures": {
+    "BaratNagyConj38K8RainbowFactor.lean": {
+      "code_sha256": "ec9a82d670960100512f7680b28534f9c372b81f87c010f7c9c08abeb50b8fbe",
+      "code_lines": 3,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BaratNagyConj38K8RainbowFactor/Defs.lean": {
+      "code_sha256": "4b74e3d567800a70d1ffff0620c2fc427574aef13385f91eef41547d247e4361",
+      "code_lines": 14,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BaratNagyConj38K8RainbowFactor/Proof.lean": {
+      "code_sha256": "776340a8e6f6500b47dcd2e55bffbf7b18d04cf9713e94993203aecbdb3be19c",
+      "code_lines": 150,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BaratNagyConj38K8RainbowFactor/Sanity.lean": {
+      "code_sha256": "3e83b967632a9e1c87f9e328f9ade22c82d0b244f34bc00017f804c54daadfe3",
+      "code_lines": 63,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BaratNagyConj38K8RainbowFactor/Verify.lean": {
+      "code_sha256": "72000a5129d3805be72151374e7a195652a522d6fab2d15c68f37c6ee05ac5f8",
+      "code_lines": 11,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b54769ce3f6d2dc1c365ee6a97a5b19f7865404793b8a232c9292c2c0adb1b03",
+    "lakefile.toml": "8f807dd03ea554e5f092edc253493af916cf554d2779dd8c358358f2457bc0fb"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_neg_const",
+      "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_pos_k3",
+      "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_pos_k3",
+      "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_neg_reversed",
+      "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_neg_asym",
+      "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_neg_monochrome",
+      "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_pos_k2",
+      "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_neg_deg1"
+    ],
+    "nonvacuous_witnesses": 0,
+    "positive_tests": 3,
+    "negative_tests": 5,
+    "errors": []
+  },
+  "declarations_verified": 9,
+  "axioms_stdout_sha256": "dcbfd0f321de2b434370410ec17a03e0cb543bb7484e97906de35ebebbc874a5",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "Arxiv1701_08220.SevenObstruction.factor_sum": "∀ {m k : Nat} {c : Fin m → Fin m → Fin k} {V : Finset (Fin m)} {E : Finset (Prod (Fin m) (Fin m))},   Arxiv1701_08220.RainbowFactor c V E →     ∀ {G : Type} [inst : AddCommMonoid G] (w : Fin m → G),       Eq (E.sum fun e => instHAdd.hAdd (w e.fst) (w e.snd)) (instHAdd.hAdd (V.sum fun i => w i) (V.sum fun i => w i))",
+      "Arxiv1701_08220.SevenObstruction.factor_count": "∀ {m k : Nat} {c : Fin m → Fin m → Fin k} {V : Finset (Fin m)} {E : Finset (Prod (Fin m) (Fin m))},   Arxiv1701_08220.RainbowFactor c V E → Eq E.card V.card",
+      "Arxiv1701_08220.SevenObstruction.representatives": "∀ {m k : Nat} {c : Fin m → Fin m → Fin k} {V : Finset (Fin m)} {E : Finset (Prod (Fin m) (Fin m))},   Arxiv1701_08220.RainbowFactor c V E →     instLENat.le k V.card →       And (Eq V.card k)         (Exists fun g =>           And (∀ (i : Fin k), And (SetLike.instMembership.mem E (g i)) (Eq (c (g i).fst (g i).snd) i))             (Eq (Finset.image g Finset.univ) E))",
+      "Arxiv1701_08220.SevenObstruction.proper_colour": "Arxiv1701_08220.Proper Arxiv1701_08220.SevenObstruction.colour",
+      "Arxiv1701_08220.SevenObstruction.edge_weight": "∀ (i j : Fin 8),   instLTFin.lt i j →     Eq (instHAdd.hAdd (Arxiv1701_08220.SevenObstruction.w i) (Arxiv1701_08220.SevenObstruction.w j))       (Arxiv1701_08220.SevenObstruction.weight ((i.val.decLt 4).decide (instLTNat.lt i.val 4))         (Arxiv1701_08220.SevenObstruction.colour i j))",
+      "Arxiv1701_08220.SevenObstruction.mismatch": "∀ (a : Fin 7 → Bool) (j : Fin 8),   Ne     (instHAdd.hAdd (Finset.univ.sum fun i => Arxiv1701_08220.SevenObstruction.weight (a i) i)       (instHAdd.hAdd (Arxiv1701_08220.SevenObstruction.w j) (Arxiv1701_08220.SevenObstruction.w j)))     (instHAdd.hAdd (Finset.univ.sum fun v => Arxiv1701_08220.SevenObstruction.w v)       (Finset.univ.sum fun v => Arxiv1701_08220.SevenObstruction.w v))",
+      "Arxiv1701_08220.SevenObstruction.impossible": "∀ (S : Finset (Fin 8)) (T : Finset (Prod (Fin 8) (Fin 8))),   instLENat.le 7 S.card → Arxiv1701_08220.RainbowFactor Arxiv1701_08220.SevenObstruction.colour S T → False",
+      "BaratNagyConj38K8RainbowFactor.obstruction": "Exists fun c =>   And (Arxiv1701_08220.Proper c)     (Not (Exists fun V => Exists fun E => And (Or (Eq V.card 7) (Eq V.card 8)) (Arxiv1701_08220.RainbowFactor c V E)))",
+      "BaratNagyConj38K8RainbowFactor.not_barat_nagy_factor": "Not   (∀ (n : Nat),     instLENat.le 2 n →       ∀ (c : Fin (instHMul.hMul 2 n) → Fin (instHMul.hMul 2 n) → Fin (instHSub.hSub (instHMul.hMul 2 n) 1)),         Arxiv1701_08220.Proper c →           Exists fun V =>             Exists fun E =>               And (Or (Eq V.card (instHSub.hSub (instHMul.hMul 2 n) 1)) (Eq V.card (instHMul.hMul 2 n)))                 (Arxiv1701_08220.RainbowFactor c V E))"
+    },
+    "verify_axiom_queries_count": 9,
+    "trusted_definition_surface": [
+      "Arxiv1701_08220.Proper (BaratNagyConj38K8RainbowFactor.Defs)",
+      "Arxiv1701_08220.RainbowFactor (BaratNagyConj38K8RainbowFactor.Defs)",
+      "Arxiv1701_08220.SevenObstruction.W (BaratNagyConj38K8RainbowFactor.Proof)",
+      "Arxiv1701_08220.SevenObstruction.colour (BaratNagyConj38K8RainbowFactor.Proof)",
+      "Arxiv1701_08220.SevenObstruction.colour._proof_1 (BaratNagyConj38K8RainbowFactor.Proof)",
+      "Arxiv1701_08220.SevenObstruction.w (BaratNagyConj38K8RainbowFactor.Proof)",
+      "Arxiv1701_08220.SevenObstruction.w._proof_1 (BaratNagyConj38K8RainbowFactor.Proof)",
+      "Arxiv1701_08220.SevenObstruction.w._proof_2 (BaratNagyConj38K8RainbowFactor.Proof)",
+      "Arxiv1701_08220.SevenObstruction.weight (BaratNagyConj38K8RainbowFactor.Proof)"
+    ],
+    "custom_definition_count": 9,
+    "spec_comparator_checked": 4,
+    "spec_comparator_theorems_checked": 2,
+    "spec_comparator_definitions_checked": 2,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "Arxiv1701_08220.SevenObstruction.obstruction": "∃ (c : Fin 8 → Fin 8 → Fin 7), Arxiv1701_08220.Proper c ∧ ¬∃ (V : Finset (Fin 8)) (E : Finset (Fin 8 × Fin 8)), (V.card = 7 ∨ V.card = 8) ∧ Arxiv1701_08220.RainbowFactor c V E",
+      "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor": "¬∀ (n : ℕ), 2 ≤ n → ∀ (c : Fin (2 * n) → Fin (2 * n) → Fin (2 * n - 1)), Arxiv1701_08220.Proper c → ∃ (V : Finset (Fin (2 * n))) (E : Finset (Fin (2 * n) × Fin (2 * n))), (V.card = 2 * n - 1 ∨ V.card = 2 * n) ∧ Arxiv1701_08220.RainbowFactor c V E"
+    },
+    "statement_sha256": {
+      "Arxiv1701_08220.SevenObstruction.obstruction": "1f2167b71c2840fe5060cb1d1838212efc920d1f8fd03b195877693224d3f5e4",
+      "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor": "a4bc8562fb9e3a92879805a18c4930eca18483dcc4d35376d7b4bf4d17db1db8"
+    },
+    "binders": {
+      "Arxiv1701_08220.SevenObstruction.obstruction": 0,
+      "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor": 0
+    },
+    "witness_coverage": {
+      "Arxiv1701_08220.SevenObstruction.obstruction": "inapplicable",
+      "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor": "inapplicable"
+    },
+    "nonvacuity": {
+      "Arxiv1701_08220.SevenObstruction.obstruction": "True",
+      "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor": "True"
+    },
+    "witnesses": {
+      "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor": [],
+      "Arxiv1701_08220.SevenObstruction.obstruction": []
+    },
+    "surface": [
+      "Arxiv1701_08220.RainbowFactor",
+      "Arxiv1701_08220.Proper"
+    ],
+    "domain_model_surface": [
+      "Arxiv1701_08220.RainbowFactor",
+      "Arxiv1701_08220.Proper"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_08220.Proper"
+        ],
+        "name": "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_neg_const",
+        "statement": "¬Arxiv1701_08220.Proper fun (x x_1 : Fin 3) => 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_08220.Proper",
+          "BaratNagyConj38K8RainbowFactor.Sanity.k3Rainbow"
+        ],
+        "name": "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_pos_k3",
+        "statement": "Arxiv1701_08220.Proper BaratNagyConj38K8RainbowFactor.Sanity.k3Rainbow"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_08220.RainbowFactor",
+          "BaratNagyConj38K8RainbowFactor.Sanity.k3Rainbow"
+        ],
+        "name": "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_pos_k3",
+        "statement": "Arxiv1701_08220.RainbowFactor BaratNagyConj38K8RainbowFactor.Sanity.k3Rainbow {0, 1, 2} {(0, 1), (0, 2), (1, 2)}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_08220.RainbowFactor",
+          "BaratNagyConj38K8RainbowFactor.Sanity.k3Rainbow"
+        ],
+        "name": "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_neg_reversed",
+        "statement": "¬Arxiv1701_08220.RainbowFactor BaratNagyConj38K8RainbowFactor.Sanity.k3Rainbow {0, 1, 2} {(1, 0), (0, 2), (1, 2)}"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_08220.Proper",
+          "BaratNagyConj38K8RainbowFactor.Sanity.k2Asym"
+        ],
+        "name": "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_neg_asym",
+        "statement": "¬Arxiv1701_08220.Proper BaratNagyConj38K8RainbowFactor.Sanity.k2Asym"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_08220.RainbowFactor"
+        ],
+        "name": "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_neg_monochrome",
+        "statement": "¬Arxiv1701_08220.RainbowFactor (fun (x x_1 : Fin 3) => 0) {0, 1, 2} {(0, 1), (0, 2), (1, 2)}"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_08220.Proper"
+        ],
+        "name": "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_pos_k2",
+        "statement": "Arxiv1701_08220.Proper fun (x x_1 : Fin 2) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_08220.RainbowFactor",
+          "BaratNagyConj38K8RainbowFactor.Sanity.k3Rainbow"
+        ],
+        "name": "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_neg_deg1",
+        "statement": "¬Arxiv1701_08220.RainbowFactor BaratNagyConj38K8RainbowFactor.Sanity.k3Rainbow {0, 1, 2} {(0, 1), (0, 2)}"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_pos_k2",
+        "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_pos_k3",
+        "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_pos_k3"
+      ],
+      "negative": [
+        "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_neg_asym",
+        "BaratNagyConj38K8RainbowFactor.Sanity.sanity_proper_neg_const",
+        "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_neg_deg1",
+        "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_neg_monochrome",
+        "BaratNagyConj38K8RainbowFactor.Sanity.sanity_rainbow_neg_reversed"
+      ]
+    }
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "601e47647a702f2cb5d40ead8b0ef23f9cb7d250bb4253f28873438365bdffc6",
+      "reader_sha256": "b54769ce3f6d2dc1c365ee6a97a5b19f7865404793b8a232c9292c2c0adb1b03",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

@@ -1,0 +1,259 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Refutation of Barát–Nagy Conjecture 3.8 at n = 4 (K_8)"
+  description: >-
+    We give a proper seven-colouring of the edges of K_8 with no rainbow
+    2-factor on seven or eight vertices. This refutes Conjecture 3.8 of Barát
+    and Nagy (arXiv:1701.08220v1) at n=4 and also Conjecture 3.9 of their 2019
+    paper in Ars Math. Contemp., which allows additional colours. We label two
+    blocks of four vertices by the binary plane and cyclically permute the
+    three internal colours in one block. A rainbow factor on seven vertices
+    would have four crossing edges. Counting endpoints forces its remaining
+    edges to split two to one between the blocks. The two edges in one block
+    then have a combined label that differs from the label of the single edge
+    in the other block, contradicting even degree. The associated Latin square
+    belongs to a known transversal-free class. We leave the question for n >=
+    5 open. Lean 4 proves 2 of 2 compared theorems. AI systems generated and
+    checked the proof. No human mathematician has yet refereed the proof.
+    Companion page and archive:
+    https://mathdiscoveries.org/results/barat-nagy-conj-3-8-k8-rainbow-factor
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C15", "05C70", "05B15"]
+
+sources:
+  - title: "Refutation of Barát–Nagy Conjecture 3.8 at n = 4 (K_8)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/barat-nagy-conj-3-8-k8-rainbow-factor"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/barat-nagy-conj-3-8-k8-rainbow-factor"
+    relationship: other
+    author_endorsement: participated
+    note: >-
+      Archive record for this standalone Lean 4 + Mathlib (v4.35.0)
+      formalization proving Arxiv1701_08220.SevenObstruction.obstruction and
+      Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor unconditionally
+      with zero sorry outside Challenge.lean, zero native_decide, and standard
+      axioms only. Generated and checked by AI systems. No human mathematician
+      has yet refereed the proof.
+  - title: "Transversals in generalized Latin squares"
+    authors:
+      - "János Barát"
+      - "Zoltán Lóránt Nagy"
+    id: "https://arxiv.org/abs/1701.08220"
+    type: paper
+    location: "arXiv:1701.08220v1, Section 3, Conjecture 3.8, p. 7 (published Ars Math. Contemp. 16 (2019), 39–47, doi:10.26493/1855-3974.1316.2d2, Zbl 1416.05054)"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Poses Conjecture 3.8 refuted here at n = 4 (K_8). Verified against the
+      arXiv:1701.08220v1 preprint and ELTE repository copy, and against the
+      typeset 2019 Ars Math. Contemp. text (pp. 45-46, library PDF copy), where
+      it is Conjecture 3.9, stated for proper edge-colourings by at least
+      2n - 1 colours.
+  - title: "A Generalisation of Transversals for Latin Squares"
+    authors:
+      - "Ian M. Wanless"
+    id: "https://doi.org/10.37236/1629"
+    type: paper
+    location: "Electronic Journal of Combinatorics 9 (2002), R12, pp. 11–12"
+    relationship: background
+    author_endorsement: n/a
+    note: "Counts the main classes of order eight without a transversal."
+  - title: "LS8notrans"
+    authors:
+      - "Ian M. Wanless"
+    id: "Ian M. Wanless, LS8notrans data (undated file), entry 3"
+    type: other
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Data of order-8 Latin squares without transversals (undated dataset file;
+      no publication date claimed). The order-8 Latin square read off colour
+      (colours shifted by 1, diagonal set to a fresh symbol 0) is in the same
+      main class as entry 3 (main-class map checked on all 64 cells; brute force
+      over all 40320 permutations finds 0 transversals in either square). Wanless,
+      Electronic Journal of Combinatorics 9 (2002), R12, counts 33 such main
+      classes. The underlying Latin square is this known class, not a new
+      one; only the explicit refutation of Conjecture 3.8 at n = 4 via K_8 is
+      claimed here.
+  - title: "Enumeration of Latin squares with conjugate symmetry"
+    authors:
+      - "Brendan D. McKay"
+      - "Ian M. Wanless"
+    id: "https://arxiv.org/abs/2104.07902"
+    type: paper
+    location: "arXiv:2104.07902v1, Table 5 and Theorem 2.4(ii), pp. 15–16"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Relates one-factorizations to symmetric unipotent Latin squares and
+      tabulates six classes under simultaneous row and column relabelling
+      with an independent symbol permutation at order eight. The companion
+      enumeration of rainbow factors is separate from the Lean proof.
+  - title: "Decompositions into spanning rainbow structures"
+    authors:
+      - "Richard Montgomery"
+      - "Alexey Pokrovskiy"
+      - "Benny Sudakov"
+    id: "https://arxiv.org/abs/1805.07564"
+    type: paper
+    location: "arXiv:1805.07564 / Proc. Lond. Math. Soc. (2019), doi:10.1112/plms.12245"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Forward citation of Barát–Nagy read in full (arXiv PDF): cites Barát–Nagy
+      only for Conjecture 3.4 (generalized Latin square decompositions), with
+      zero mentions of Conjecture 3.8 or K_8.
+  - title: "On the number of symbols that forces a transversal"
+    authors:
+      - "Peter Keevash"
+      - "Liana Yepremyan"
+    id: "https://arxiv.org/abs/1805.10911"
+    type: paper
+    location: "arXiv:1805.10911v1 (2018)"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Forward citation of Barát–Nagy read in full (arXiv PDF): cites Barát–Nagy
+      solely for the 3n^2/4 upper bound on l(n), with zero mentions of
+      2-factors or Conjecture 3.8.
+  - title: "Parity of transversals of Latin squares"
+    authors:
+      - "Darcy Best"
+      - "Ian M. Wanless"
+    id: "https://arxiv.org/abs/1912.11230"
+    type: paper
+    location: "arXiv:1912.11230v1 / Algebr. Comb. (2020), doi:10.5802/alco.103"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Forward citation of Barát–Nagy (2019) read in full (arXiv PDF): zero
+      mentions of 2-factors or Conjecture 3.8.
+  - title: "New bounds for Ryser's conjecture and related problems"
+    authors:
+      - "Peter Keevash"
+      - "Alexey Pokrovskiy"
+      - "Benny Sudakov"
+      - "Liana Yepremyan"
+    id: "https://arxiv.org/abs/2005.00526"
+    type: paper
+    location: "arXiv:2005.00526v2 / Trans. Amer. Math. Soc. Ser. B (2022), doi:10.1090/btran/92"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Forward citation of Barát–Nagy (2019) read in full (arXiv PDF): cites
+      Barát–Nagy solely for the 3n^2/4 upper bound on l(n), with zero mentions
+      of 2-factors or Conjecture 3.8.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Unconditionally proves both compared theorems in standalone pure-kernel
+    Lean 4 + Mathlib (v4.35.0): Arxiv1701_08220.SevenObstruction.obstruction
+    and Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor, backed by 9
+    explicitly listed public theorems audited via #print axioms in
+    BaratNagyConj38K8RainbowFactor/Verify.lean (excluding the 8 calibration
+    checks in BaratNagyConj38K8RainbowFactor/Sanity.lean and the 2 term aliases
+    in Solution.lean). Zero sorry in Solution.lean and the
+    BaratNagyConj38K8RainbowFactor library outside Challenge.lean
+    (Challenge.lean intentionally holds the Palomar Comparator sorry
+    placeholders), zero native_decide, and standard axioms [propext,
+    Classical.choice, Quot.sound] only. Only n = 4 (K_8) is settled against
+    arXiv:1701.08220v1 (confirmed as Conjecture 3.9 in the typeset 2019 Ars
+    Math. Contemp. text, pp. 45-46, library PDF copy, with no small-n
+    exception); other n >= 2 lie outside the scope of this formalization.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      framework: "AI systems operated by the author"
+      models: []
+      tool_setup: >-
+        Role split: the human maintainer operated the workflow and curated the
+        repository without manually authoring or refereeing proofs; autonomous
+        AI systems handled counterexample discovery, Lean 4 proof construction,
+        standalone Lean 4.35.0 packaging, and automated statement-fidelity
+        assessment (specific AI model names and versions are unrecorded in this
+        manifest where models is empty); mechanical proof checking was
+        performed by the Lean 4.35.0 kernel via lake build on Solution.lean,
+        BaratNagyConj38K8RainbowFactor,
+        BaratNagyConj38K8RainbowFactor/Sanity.lean, and
+        BaratNagyConj38K8RainbowFactor/Verify.lean (Challenge.lean
+        intentionally holds the Palomar Comparator sorry placeholders), while
+        independent Palomar Comparator verification and automated editorial
+        review take place in the Palomar submission pipeline after submission.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud VM"
+  spend_usd: "not tracked"
+  notes: >-
+    Generated and checked by AI systems. Role split: the human maintainer
+    operated the workflow and curated the repository without manually authoring
+    or refereeing proofs; autonomous AI systems handled counterexample
+    discovery, standalone Lean 4 formalization, and automated
+    statement-fidelity assessment (specific AI model identities are unrecorded
+    in this manifest); the Lean 4.35.0 kernel mechanically checked all proofs
+    and axioms in Solution.lean and the BaratNagyConj38K8RainbowFactor library
+    outside Challenge.lean. No human mathematician has yet refereed the proof.
+
+fidelity:
+  divergences: >-
+    None on the 2 compared theorems; both specification definitions
+    (Arxiv1701_08220.Proper and Arxiv1701_08220.RainbowFactor) and both
+    compared theorem statements (Arxiv1701_08220.SevenObstruction.obstruction
+    and Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor) match the
+    source specification verbatim with zero FormalConjectures dependency. Both stated disjuncts (2n - 1 or 2n vertices)
+    are retained verbatim from Barát–Nagy Conjecture 3.8 (arXiv:1701.08220v1).
+    All 2 of 2 compared theorems (2 of 2 main results, 2 of 2 abstract claims)
+    and both 2 of 2 specification definitions are exact in Lean 4 with zero
+    external hypotheses and zero unformalized main claims
+    (BaratNagyConj38K8RainbowFactor/fidelity.json).
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: >-
+    Mechanically checked in the Lean 4.35.0 kernel via lake build on
+    Solution.lean, BaratNagyConj38K8RainbowFactor,
+    BaratNagyConj38K8RainbowFactor/Sanity.lean, and
+    BaratNagyConj38K8RainbowFactor/Verify.lean (9 explicitly listed public
+    theorems in Verify.lean excluding the 8 calibration checks in Sanity.lean
+    and the 2 term aliases in Solution.lean, zero sorry outside Challenge.lean,
+    zero native_decide, standard axioms only). Independent Palomar Comparator
+    verification and automated editorial review take place in the Palomar
+    submission pipeline after submission. An automated statement-fidelity
+    assessment recorded in BaratNagyConj38K8RainbowFactor/fidelity.json maps 2
+    of 2 formal Lean theorem statements and 2 of 2 specification definitions
+    against their informal mathematical statements. The assessment confirmed
+    all statements and definitions exact and the single nat_truncating_sub
+    convention safe. No human mathematician has yet refereed the proof.
+
+alignment:
+  namespace: "Arxiv1701_08220.SevenObstruction"
+  theorems:
+    - name: "obstruction"
+      informal: >-
+        There exists a proper 7-edge-colouring of the complete graph K_8 that
+        contains no rainbow 2-factor on 7 or 8 vertices.
+    - name: "not_barat_nagy_factor"
+      informal: >-
+        It is false that for every integer n >= 2 and every proper
+        (2n - 1)-edge-colouring of K_{2n}, there exists a rainbow 2-factor on
+        2n - 1 or 2n vertices (refuting Barát–Nagy Conjecture 3.8 of
+        arXiv:1701.08220v1 at n = 4).

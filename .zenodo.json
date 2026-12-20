@@ -1,0 +1,88 @@
+{
+  "title": "Refutation of Barát–Nagy Conjecture 3.8 at n = 4 (K_8)",
+  "upload_type": "software",
+  "description": "Standalone Lean 4 + Mathlib (v4.35.0) formalization refuting Conjecture 3.8 of Barát and Nagy (arXiv:1701.08220v1, Section 3) at n = 4 by constructing an explicit proper 7-edge-colouring of K_8 with no rainbow 2-factor on 7 or 8 vertices. Across 2 compared theorems (Arxiv1701_08220.SevenObstruction.obstruction and Arxiv1701_08220.SevenObstruction.not_barat_nagy_factor, backed by 9 explicitly listed public theorems in Verify.lean excluding 8 calibration checks in Sanity.lean and 2 term aliases in Solution.lean), Solution.lean and the BaratNagyConj38K8RainbowFactor library prove the refutation unconditionally via a two-block F_2^2 colouring with a fixed-point-free 3-cycle twist and an endpoint-sum invariant in Z/3 x F_2 x F_2, using zero sorry outside Challenge.lean (which intentionally holds the Palomar Comparator sorry placeholders), zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only. The Lean proof addresses n = 4 in arXiv:1701.08220v1 (confirmed as Conjecture 3.9 in the typeset 2019 Ars Math. Contemp. text, pp. 45-46, library PDF copy, with no small-n exception). The companion paper checks n = 2, 3 at the minimum palette and leaves n >= 5 open. Its enumeration of the six classes at order eight is independent of the Lean proof. See McKay and Wanless, arXiv:2104.07902v1, Table 5 and Theorem 2.4(ii), for the class counts and correspondence. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/barat-nagy-conj-3-8-k8-rainbow-factor",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "rainbow 2-factor",
+    "1-factorization",
+    "proper edge-coloring",
+    "complete graph",
+    "Barat-Nagy conjecture",
+    "math.CO",
+    "MSC 2020: 05C15",
+    "MSC 2020: 05C70",
+    "MSC 2020: 05B15"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/barat-nagy-conj-3-8-k8-rainbow-factor",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1701.08220",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.26493/1855-3974.1316.2d2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1805.07564",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1805.10911",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1912.11230",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2005.00526",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.37236/1629",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2104.07902",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.1112/plms.12245",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5802/alco.103",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/btran/92",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

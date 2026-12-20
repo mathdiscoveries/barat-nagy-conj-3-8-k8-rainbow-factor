@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
+title: "Refutation of Barát–Nagy Conjecture 3.8 at n = 4 (K_8)"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+abstract: >-
+  Standalone Lean 4 + Mathlib (v4.35.0) formalization refuting Conjecture 3.8
+  of Barát and Nagy (arXiv:1701.08220v1, Section 3) at n = 4 by constructing an
+  explicit proper 7-edge-colouring of K_8 with no rainbow 2-factor on 7 or 8
+  vertices. Across 2 compared theorems backed by 9 explicitly listed public
+  theorems in Verify.lean (excluding 8 calibration checks in Sanity.lean and 2
+  term aliases in Solution.lean), Solution.lean and the
+  BaratNagyConj38K8RainbowFactor library compile with zero sorry outside
+  Challenge.lean, zero native_decide, and standard axioms {propext,
+  Classical.choice, Quot.sound} only. Generated and checked by AI systems. No
+  human mathematician has yet refereed the proof.
