@@ -221,6 +221,14 @@
       "summary": "reader checksum note added"
     },
     {
+      "path": "formalization.yaml",
+      "source_sha256": "c6e0f86a43b801992a094a53408d1401ec5d8ec0a1ba127966232725ee3bf58b",
+      "source_lines": 269,
+      "reader_sha256": "0b78a1de981d2d4a22cb29d7f61e85ebd5b30a48d4c09f6a3dd124145e358680",
+      "reader_lines": 270,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "lake-manifest.json",
       "source_sha256": "601e47647a702f2cb5d40ead8b0ef23f9cb7d250bb4253f28873438365bdffc6",
       "source_lines": 117,
